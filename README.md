@@ -7,7 +7,7 @@
 
 ## ✨ Features
 
-- **Hide** and **Extract**:
+- **Hide** and **Extrat**:
   - Text data
   - Audio files (.wav, .mp3 converted internally)
   - Images (.png, .jpg)
